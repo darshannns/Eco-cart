@@ -1,0 +1,170 @@
+Food Product,Total Footprint (kg CO2e/kg),Preparation Impact,Disposal Impact,Impact Rating
+abrasive cleaner,0.8,0.12,0.04,Low
+artif. sweetener,0.8,0.12,0.04,Low
+baby cosmetics,0.8,0.12,0.04,Low
+baby food,0.8,0.12,0.04,Low
+bags,0.8,0.12,0.04,Low
+baking powder,0.8,0.12,0.04,Low
+bathroom cleaner,0.8,0.12,0.04,Low
+beef,30.0,4.5,1.5,Very High
+berries,0.8,0.12,0.04,Low
+beverages,0.8,0.12,0.04,Low
+bottled beer,0.8,0.12,0.04,Low
+bottled water,0.8,0.12,0.04,Low
+brandy,0.8,0.12,0.04,Low
+brown bread,1.2,0.18,0.06,Low-Medium
+butter,12.0,1.8,0.6,High
+butter milk,12.0,1.8,0.6,High
+cake bar,0.8,0.12,0.04,Low
+candles,0.8,0.12,0.04,Low
+candy,0.8,0.12,0.04,Low
+canned beer,0.8,0.12,0.04,Low
+canned fish,6.0,0.9,0.3,Medium-High
+canned fruit,0.6,0.09,0.03,Low
+canned vegetables,0.6,0.09,0.03,Low
+cat food,0.8,0.12,0.04,Low
+cereals,0.8,0.12,0.04,Low
+chewing gum,0.8,0.12,0.04,Low
+chicken,6.0,0.9,0.3,Medium-High
+chocolate,18.0,2.7,0.9,Very High
+chocolate marshmallow,18.0,2.7,0.9,Very High
+citrus fruit,0.6,0.09,0.03,Low
+cleaner,0.8,0.12,0.04,Low
+cling film/bags,0.8,0.12,0.04,Low
+cocoa drinks,18.0,2.7,0.9,Very High
+coffee,18.0,2.7,0.9,Very High
+condensed milk,2.5,0.38,0.12,Medium
+cooking chocolate,18.0,2.7,0.9,Very High
+cookware,0.8,0.12,0.04,Low
+cream,12.0,1.8,0.6,High
+cream cheese,12.0,1.8,0.6,High
+curd,0.8,0.12,0.04,Low
+curd cheese,12.0,1.8,0.6,High
+decalcifier,0.8,0.12,0.04,Low
+dental care,0.8,0.12,0.04,Low
+dessert,0.8,0.12,0.04,Low
+detergent,0.8,0.12,0.04,Low
+dish cleaner,0.8,0.12,0.04,Low
+dishes,0.8,0.12,0.04,Low
+dog food,0.8,0.12,0.04,Low
+domestic eggs,6.0,0.9,0.3,Medium-High
+female sanitary products,0.8,0.12,0.04,Low
+finished products,0.8,0.12,0.04,Low
+fish,6.0,0.9,0.3,Medium-High
+flour,1.2,0.18,0.06,Low-Medium
+flower (seeds),0.8,0.12,0.04,Low
+flower soil/fertilizer,0.8,0.12,0.04,Low
+frankfurter,0.8,0.12,0.04,Low
+frozen chicken,6.0,0.9,0.3,Medium-High
+frozen dessert,0.8,0.12,0.04,Low
+frozen fish,6.0,0.9,0.3,Medium-High
+frozen fruits,0.6,0.09,0.03,Low
+frozen meals,0.8,0.12,0.04,Low
+frozen potato products,0.6,0.09,0.03,Low
+frozen vegetables,0.6,0.09,0.03,Low
+fruit/vegetable juice,0.6,0.09,0.03,Low
+grapes,0.8,0.12,0.04,Low
+hair spray,0.8,0.12,0.04,Low
+ham,0.8,0.12,0.04,Low
+hamburger meat,6.0,0.9,0.3,Medium-High
+hard cheese,12.0,1.8,0.6,High
+herbs,0.6,0.09,0.03,Low
+honey,0.8,0.12,0.04,Low
+house keeping products,0.8,0.12,0.04,Low
+hygiene articles,0.8,0.12,0.04,Low
+ice cream,12.0,1.8,0.6,High
+instant coffee,18.0,2.7,0.9,Very High
+instant food products,0.8,0.12,0.04,Low
+jam,0.8,0.12,0.04,Low
+ketchup,0.8,0.12,0.04,Low
+kitchen towels,0.8,0.12,0.04,Low
+kitchen utensil,0.8,0.12,0.04,Low
+light bulbs,0.8,0.12,0.04,Low
+liqueur,0.8,0.12,0.04,Low
+liquor,0.8,0.12,0.04,Low
+liquor (appetizer),0.8,0.12,0.04,Low
+liver loaf,0.8,0.12,0.04,Low
+long life bakery product,0.8,0.12,0.04,Low
+make up remover,0.8,0.12,0.04,Low
+male cosmetics,0.8,0.12,0.04,Low
+margarine,0.8,0.12,0.04,Low
+mayonnaise,0.8,0.12,0.04,Low
+meat,6.0,0.9,0.3,Medium-High
+meat spreads,6.0,0.9,0.3,Medium-High
+misc. beverages,0.8,0.12,0.04,Low
+mustard,0.8,0.12,0.04,Low
+napkins,0.8,0.12,0.04,Low
+newspapers,0.8,0.12,0.04,Low
+nut snack,0.8,0.12,0.04,Low
+nuts/prunes,0.8,0.12,0.04,Low
+oil,0.8,0.12,0.04,Low
+onions,0.6,0.09,0.03,Low
+organic products,0.8,0.12,0.04,Low
+organic sausage,6.0,0.9,0.3,Medium-High
+other vegetables,0.6,0.09,0.03,Low
+packaged fruit/vegetables,0.6,0.09,0.03,Low
+pasta,0.8,0.12,0.04,Low
+pastry,1.2,0.18,0.06,Low-Medium
+pet care,0.8,0.12,0.04,Low
+photo/film,0.8,0.12,0.04,Low
+pickled vegetables,0.6,0.09,0.03,Low
+pip fruit,0.6,0.09,0.03,Low
+popcorn,0.8,0.12,0.04,Low
+pork,12.0,1.8,0.6,High
+potato products,0.6,0.09,0.03,Low
+potted plants,0.8,0.12,0.04,Low
+preservation products,0.8,0.12,0.04,Low
+processed cheese,12.0,1.8,0.6,High
+prosecco,0.8,0.12,0.04,Low
+pudding powder,0.8,0.12,0.04,Low
+ready soups,0.8,0.12,0.04,Low
+red/blush wine,0.8,0.12,0.04,Low
+rice,2.5,0.38,0.12,Medium
+roll products,1.2,0.18,0.06,Low-Medium
+rolls/buns,1.2,0.18,0.06,Low-Medium
+root vegetables,0.6,0.09,0.03,Low
+rubbing alcohol,0.8,0.12,0.04,Low
+rum,0.8,0.12,0.04,Low
+salad dressing,0.8,0.12,0.04,Low
+salt,0.8,0.12,0.04,Low
+salty snack,0.8,0.12,0.04,Low
+sauces,0.8,0.12,0.04,Low
+sausage,6.0,0.9,0.3,Medium-High
+seasonal products,0.8,0.12,0.04,Low
+semi-finished bread,1.2,0.18,0.06,Low-Medium
+shopping bags,0.8,0.12,0.04,Low
+skin care,0.8,0.12,0.04,Low
+sliced cheese,12.0,1.8,0.6,High
+snack products,0.8,0.12,0.04,Low
+soap,0.8,0.12,0.04,Low
+soda,0.8,0.12,0.04,Low
+soft cheese,12.0,1.8,0.6,High
+softener,0.8,0.12,0.04,Low
+sound storage medium,0.8,0.12,0.04,Low
+soups,0.8,0.12,0.04,Low
+sparkling wine,0.8,0.12,0.04,Low
+specialty bar,0.8,0.12,0.04,Low
+specialty cheese,12.0,1.8,0.6,High
+specialty chocolate,18.0,2.7,0.9,Very High
+specialty fat,0.8,0.12,0.04,Low
+specialty vegetables,0.6,0.09,0.03,Low
+spices,0.8,0.12,0.04,Low
+spread cheese,12.0,1.8,0.6,High
+sugar,0.8,0.12,0.04,Low
+sweet spreads,0.8,0.12,0.04,Low
+syrup,0.8,0.12,0.04,Low
+tea,0.8,0.12,0.04,Low
+tidbits,0.8,0.12,0.04,Low
+toilet cleaner,0.8,0.12,0.04,Low
+tropical fruit,0.6,0.09,0.03,Low
+turkey,0.8,0.12,0.04,Low
+uht-milk,2.5,0.38,0.12,Medium
+vinegar,0.8,0.12,0.04,Low
+waffles,0.8,0.12,0.04,Low
+whipped/sour cream,12.0,1.8,0.6,High
+whisky,0.8,0.12,0.04,Low
+white bread,1.2,0.18,0.06,Low-Medium
+white wine,0.8,0.12,0.04,Low
+whole milk,2.5,0.38,0.12,Medium
+yogurt,2.5,0.38,0.12,Medium
+zwieback,0.8,0.12,0.04,Low

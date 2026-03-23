@@ -1,0 +1,14 @@
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+backend/__pycache__/
+backend/routes/__pycache__/
+backend/services/__pycache__/
+backend/database/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+.DS_Store
+Thumbs.db
