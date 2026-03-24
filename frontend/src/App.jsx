@@ -64,6 +64,7 @@ function App() {
   const [authMode, setAuthMode] = useState('login')
   const [selectedRole, setSelectedRole] = useState('user')
   const [authName, setAuthName] = useState('')
+  const [authPassword, setAuthPassword] = useState('')
   const [authUpiId, setAuthUpiId] = useState(defaultVendorProfile.upiId)
   const [status, setStatus] = useState('')
   const [currentAccount, setCurrentAccount] = useState(null)
@@ -115,6 +116,10 @@ function App() {
       setStatus('Enter a name to continue.')
       return
     }
+    if (!authPassword.trim()) {
+      setStatus('Enter a password to continue.')
+      return
+    }
 
     setStatus(authMode === 'login' ? 'Logging in...' : 'Registering...')
 
@@ -126,6 +131,7 @@ function App() {
           mode: authMode,
           role: selectedRole,
           name: authName.trim(),
+          password: authPassword,
           upi_id: selectedRole === 'vendor' ? authUpiId.trim() : '',
         }),
       })
@@ -155,6 +161,7 @@ function App() {
   const logout = () => {
     setCurrentAccount(null)
     setAuthName('')
+    setAuthPassword('')
     setStatus('')
     setPaymentDone(false)
     setPaymentStep(1)
@@ -467,6 +474,11 @@ function App() {
         <label className="field">
           <span>Name</span>
           <input value={authName} onChange={(e) => setAuthName(e.target.value)} placeholder={selectedRole === 'vendor' ? 'Store owner or store name' : 'Customer name'} />
+        </label>
+
+        <label className="field">
+          <span>Password</span>
+          <input type="password" value={authPassword} onChange={(e) => setAuthPassword(e.target.value)} placeholder={authMode === 'login' ? 'Enter password' : 'Create password'} />
         </label>
 
         {selectedRole === 'vendor' && (

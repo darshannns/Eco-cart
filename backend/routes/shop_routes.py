@@ -1,8 +1,9 @@
 from flask import Blueprint, request, jsonify
+
+from database.mongo import get_next_sequence, orders_collection
 from services.carbon_service import list_catalog
 
 shop_blueprint = Blueprint('shop', __name__)
-orders = []
 
 
 @shop_blueprint.route('/catalog', methods=['GET'])
@@ -14,6 +15,7 @@ def catalog():
         'items': items,
     })
 
+
 @shop_blueprint.route('/create_order', methods=['POST'])
 def create_order():
     data = request.json or {}
@@ -23,8 +25,16 @@ def create_order():
     rating = data.get('rating')
     if not all([user_id, item, carbon is not None, rating is not None]):
         return jsonify({'error': 'user_id, item, carbon, rating required'}), 400
-    order = {"id": len(orders) + 1, "user_id": user_id, "item": item, "carbon": carbon, "rating": rating}
-    orders.append(order)
+
+    order = {
+        'id': get_next_sequence('order_id'),
+        'type': 'order',
+        'user_id': int(user_id),
+        'item': item,
+        'carbon': float(carbon),
+        'rating': int(rating),
+    }
+    orders_collection.insert_one(order)
     return jsonify({'ok': True, 'order': {'id': order['id']}})
 
 
@@ -43,23 +53,26 @@ def create_checkout():
         return jsonify({'error': 'user_id and total are required'}), 400
 
     checkout = {
-        'id': len(orders) + 1,
+        'id': get_next_sequence('checkout_id'),
         'type': 'checkout',
         'user_id': int(user_id),
-        'receipt_id': receipt_id or f'RCPT-{len(orders) + 1}',
+        'receipt_id': receipt_id or f'RCPT-{get_next_sequence("receipt_id")}',
         'total': float(total),
         'points_earned': int(points_earned),
         'carbon_total': float(carbon_total),
         'items': items if isinstance(items, list) else [],
         'vendor_name': vendor_name,
     }
-    orders.append(checkout)
+    orders_collection.insert_one(checkout)
     return jsonify({'ok': True, 'checkout': {'id': checkout['id'], 'receipt_id': checkout['receipt_id']}})
 
 
 @shop_blueprint.route('/user/<int:user_id>/report', methods=['GET'])
 def user_spending_report(user_id):
-    user_orders = [entry for entry in orders if entry.get('type') == 'checkout' and entry.get('user_id') == user_id]
+    user_orders = list(orders_collection.find(
+        {'type': 'checkout', 'user_id': user_id},
+        {'_id': 0}
+    ).sort('id', -1))
 
     total_spent = round(sum(entry.get('total', 0.0) for entry in user_orders), 2)
     total_points = int(sum(entry.get('points_earned', 0) for entry in user_orders))
@@ -77,6 +90,5 @@ def user_spending_report(user_id):
         'total_transactions': total_transactions,
         'average_order_value': average_order,
         'average_carbon': avg_carbon,
-        'orders': list(reversed(user_orders)),
+        'orders': user_orders,
     })
-

@@ -280,7 +280,7 @@ h1 {
 }
 
 .user-view {
-  grid-template-columns: 0.95fr 1.05fr;
+  grid-template-columns: minmax(340px, 0.9fr) minmax(560px, 1.3fr);
 }
 
 .tab-strip {
@@ -360,6 +360,11 @@ h1 {
   margin-bottom: 14px;
 }
 
+.receipt-row {
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
 .totals {
   margin-top: 18px;
   padding-top: 14px;
@@ -367,7 +372,8 @@ h1 {
 }
 
 .highlight {
-  font-size: 1.05rem;
+  font-size: 1.15rem;
+  font-weight: 700;
 }
 
 .razor-card {
@@ -537,35 +543,41 @@ h1 {
   padding: 12px;
 }
 
+.payment-panel {
+  min-width: 0;
+}
+
 .payment-flow {
-  margin-top: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  overflow-x: auto;
-  padding-bottom: 6px;
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: minmax(210px, 1fr) 36px minmax(260px, 1.18fr) 36px minmax(210px, 1fr);
+  align-items: stretch;
+  gap: 16px;
+  overflow: visible;
+  padding-bottom: 0;
 }
 
 .flow-arrow {
-  font-size: 2rem;
+  font-size: 2.2rem;
   color: #93f5b0;
   font-weight: 800;
+  align-self: center;
+  justify-self: center;
 }
 
 .phone-card {
-  width: 210px;
-  min-width: 210px;
-  min-height: 360px;
-  border-radius: 8px;
+  width: 100%;
+  min-width: 0;
+  min-height: 420px;
+  border-radius: 14px;
   background: #151515;
   border: 1px solid #2f2f3d;
-  padding: 18px 14px;
+  padding: 22px 18px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  opacity: 0.55;
-  transform: scale(0.95);
+  gap: 14px;
+  opacity: 0.68;
+  transform: scale(0.98);
   transition: transform 300ms, opacity 300ms, border-color 300ms;
   box-shadow: 0 0 10px 1px #000000ee;
 }
@@ -574,37 +586,47 @@ h1 {
   opacity: 1;
   transform: scale(1);
   border-color: #8fffad;
+  box-shadow: 0 0 0 1px rgba(143, 255, 173, 0.15), 0 18px 30px rgba(0, 0, 0, 0.35);
 }
 
 .amount {
   margin: 0;
-  font-size: 1.8rem;
+  font-size: 2.4rem;
   font-weight: 700;
   color: #9ef8bb;
   text-align: center;
+  line-height: 1;
 }
 
 .muted-small {
   margin: 0;
-  font-size: 0.76rem;
+  font-size: 0.9rem;
   color: #c2c9df;
   text-align: center;
 }
 
+.phone-card h4 {
+  margin: 2px 0 4px;
+  font-size: 1.45rem;
+  text-align: center;
+  color: #f6fffb;
+}
+
 .method-list {
   display: grid;
-  gap: 8px;
+  gap: 10px;
 }
 
 .method {
   display: flex;
   gap: 8px;
-  padding: 7px 8px;
-  border-radius: 9px;
+  padding: 12px 12px;
+  border-radius: 12px;
   border: 1px solid #353548;
-  font-size: 0.76rem;
+  font-size: 0.96rem;
   color: #e6eaff;
   background: #0f0f17;
+  align-items: center;
 }
 
 .method.active {
@@ -614,11 +636,12 @@ h1 {
 
 .bank-pill {
   border: 1px solid #353548;
-  border-radius: 9px;
-  padding: 7px 8px;
-  font-size: 0.76rem;
+  border-radius: 12px;
+  padding: 12px 12px;
+  font-size: 0.92rem;
   color: #c9d1e7;
   background: #0f0f17;
+  text-align: center;
 }
 
 .flow-btn {
@@ -627,8 +650,9 @@ h1 {
   border-radius: 999px;
   background: #050505;
   color: #fff;
-  padding: 10px 14px;
+  padding: 14px 16px;
   font-weight: 700;
+  font-size: 1rem;
 }
 
 .flow-btn.pay {
@@ -642,14 +666,14 @@ h1 {
 
 .card-fields {
   display: grid;
-  gap: 8px;
+  gap: 12px;
 }
 
 .card-fields input {
   border: 1px solid #353548;
-  border-radius: 8px;
-  padding: 8px 9px;
-  font-size: 0.76rem;
+  border-radius: 12px;
+  padding: 12px 12px;
+  font-size: 0.95rem;
   background: #0f0f17;
   color: #f3f5ff;
 }
@@ -663,28 +687,28 @@ h1 {
 .upi-step {
   display: grid;
   justify-items: center;
-  gap: 10px;
+  gap: 14px;
 }
 
 .qr-image.mini {
-  width: 130px;
+  width: 180px;
   border-radius: 14px;
 }
 
 .upi-open {
-  font-size: 0.8rem;
+  font-size: 0.95rem;
 }
 
 .success-icon {
-  width: 86px;
-  height: 86px;
+  width: 112px;
+  height: 112px;
   border-radius: 50%;
   border: 4px solid #8fffad;
   color: #8fffad;
   display: grid;
   place-items: center;
-  margin: 40px auto 0;
-  font-size: 2.4rem;
+  margin: 52px auto 6px;
+  font-size: 3rem;
   font-weight: 700;
 }
 
@@ -692,7 +716,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 14px;
+  margin-top: 22px;
 }
 
 .step-dots {
@@ -709,6 +733,11 @@ h1 {
 
 .dot.active {
   background: #8fffad;
+}
+
+.payment-note p {
+  font-size: 0.98rem;
+  line-height: 1.6;
 }
 
 .points-pill {
@@ -853,8 +882,17 @@ h1 {
     align-items: stretch;
   }
 
+  .payment-flow {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
   .flow-arrow {
     display: none;
+  }
+
+  .phone-card {
+    min-height: 360px;
   }
 
   .compact,
